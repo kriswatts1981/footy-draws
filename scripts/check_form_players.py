@@ -35,7 +35,7 @@ FORM_URL = os.environ.get(
     "https://docs.google.com/forms/d/e/"
     "1FAIpQLSenUqRm5mvqYXs4kja5fCLWtiO1x_tY9VHJY7o_nJJf_N7jnA/viewform",
 )
-ATTENDANCE_FILE = os.environ.get("ATTENDANCE_FILE", "attendance-plain.json")
+ATTENDANCE_FILE = os.environ.get("ATTENDANCE_FILE", "attendance.json")
 
 
 def squad_names(path):
