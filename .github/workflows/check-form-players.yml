@@ -4,7 +4,8 @@ on:
   schedule:
     # Weekly, Thursday 20:15 UTC = Fri 06:15 AEST — before the weekend's games,
     # so a newly-added squad player gets flagged in time to fix the form.
-    - cron: '15 20 * * 4'
+    # March to September only, so it stays quiet in the off-season.
+    - cron: '15 20 * 3-9 4'
   workflow_dispatch:
 
 permissions:
